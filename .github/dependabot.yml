@@ -38,6 +38,8 @@ updates:
         update-types: ['version-update:semver-major']
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: chore(deps)
 
   # The commit SHAs third-party actions are pinned to. AnkiQuest's own
   # workflows and actions stay at master; a release gets a week before it
@@ -49,14 +51,14 @@ updates:
     groups:
       github-actions:
         patterns: ['*']
-
-  # flake.lock: AnkiQuest/Dev, which pins the dev shell's toolchain.
     cooldown:
       default-days: 7
     ignore:
       - dependency-name: AnkiQuest/*
     commit-message:
       prefix: ci
+
+  # flake.lock, which pins AnkiQuest/Dev, the dev shell's toolchain.
   - package-ecosystem: nix
     directory: /
     schedule:
@@ -66,3 +68,5 @@ updates:
         patterns: ['*']
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: chore(deps)
