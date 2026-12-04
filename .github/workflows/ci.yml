@@ -1,6 +1,6 @@
 name: CI
 
-# master: AnkiQuest-Android-MCP's default branch
+# master: AnkiQuest/ankidroid-mcp's default branch
 on:
   push:
     branches: [main, master]

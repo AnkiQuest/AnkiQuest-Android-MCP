@@ -50,7 +50,7 @@ updates:
       github-actions:
         patterns: ['*']
 
-  # flake.lock: AnkiQuest-Dev, which pins the dev shell's toolchain.
+  # flake.lock: AnkiQuest/Dev, which pins the dev shell's toolchain.
     cooldown:
       default-days: 7
     ignore:
